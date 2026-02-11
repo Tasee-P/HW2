@@ -1,0 +1,20 @@
+# Analysis of WorldCupMatches data, Metabolite data
+**Author:** Phacharawadee Tasee
+**Course:** DSC502
+
+## Project Overview
+This project is part of Homwork, HW2, Practice to analysis and cleaning data and visual data using R
+
+## Repository Structure
+* `/data`: Raw datasets 
+* `/scripts`: R code
+* `/output`: Graph
+* `/docs`:  Analysis and answers
+
+## How to Run This Project
+1. Open HW2_Phacha.R
+2. Run the scripts located in the `/scripts` folder in numerical order.
+
+## Requirements
+* R (version 4.0 or higher)
+* R Libraries: install.packages("dplyr")
